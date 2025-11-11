@@ -1,0 +1,67 @@
+<div class="signup-container">
+  <h2>{{ 'SIGNUP_TITLE' | translate }}</h2>
+
+  <button (click)="switchLang('en')">English</button>
+  <button (click)="switchLang('ar')">العربية</button>
+
+  <form [formGroup]="signupForm" (ngSubmit)="onSubmit()" novalidate>
+
+    <label>
+      {{ 'COMPANY_AR_NAME' | translate }} *
+      <input type="text" formControlName="companyArabicName" />
+      <small *ngIf="signupForm.get('companyArabicName')?.touched && signupForm.get('companyArabicName')?.invalid">
+        {{ 'REQUIRED_FIELD' | translate }}
+      </small>
+    </label>
+
+    <label>
+      {{ 'COMPANY_EN_NAME' | translate }} *
+      <input type="text" formControlName="companyEnglishName" />
+      <small *ngIf="signupForm.get('companyEnglishName')?.touched && signupForm.get('companyEnglishName')?.invalid">
+        {{ 'REQUIRED_FIELD' | translate }}
+      </small>
+    </label>
+
+    <label>
+      {{ 'EMAIL' | translate }} *
+      <input type="email" formControlName="email" />
+      <small *ngIf="signupForm.get('email')?.touched && signupForm.get('email')?.errors?.['required']">
+        {{ 'REQUIRED_FIELD' | translate }}
+      </small>
+      <small *ngIf="signupForm.get('email')?.touched && signupForm.get('email')?.errors?.['email']">
+        {{ 'INVALID_EMAIL' | translate }}
+      </small>
+    </label>
+
+    <label>
+      {{ 'PHONE' | translate }}
+      <input type="tel" formControlName="phoneNumber" />
+      <small *ngIf="signupForm.get('phoneNumber')?.touched && signupForm.get('phoneNumber')?.invalid">
+        {{ 'INVALID_PHONE' | translate }}
+      </small>
+    </label>
+
+    <label>
+      {{ 'WEBSITE' | translate }} *
+      <input type="url" formControlName="websiteUrl" />
+      <small *ngIf="signupForm.get('websiteUrl')?.touched && signupForm.get('websiteUrl')?.invalid">
+        {{ 'REQUIRED_FIELD' | translate }}
+      </small>
+    </label>
+
+    <label>
+      {{ 'LOGO' | translate }}
+      <input type="file" (change)="onLogoChange($event)" />
+    </label>
+
+    <div *ngIf="logoPreview" class="logo-preview">
+      <img [src]="logoPreview" alt="Logo Preview" />
+    </div>
+
+    <button type="submit">{{ 'SIGNUP_BUTTON' | translate }}</button>
+  </form>
+
+  <p class="tip">
+    {{ 'ALREADY_ACCOUNT' | translate }} <a href="/login">{{ 'LOGIN' | translate }}</a>
+  </p>
+</div>

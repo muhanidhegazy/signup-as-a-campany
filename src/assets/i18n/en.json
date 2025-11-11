@@ -1,0 +1,15 @@
+{
+  "SIGNUP_TITLE": "Sign Up as a Company",
+  "COMPANY_AR_NAME": "Company Arabic Name",
+  "COMPANY_EN_NAME": "Company English Name",
+  "EMAIL": "Email Address",
+  "PHONE": "Phone Number",
+  "WEBSITE": "Website URL",
+  "LOGO": "Company Logo",
+  "SIGNUP_BUTTON": "Sign Up",
+  "ALREADY_ACCOUNT": "Already have an account?",
+  "LOGIN": "Login",
+  "INVALID_EMAIL": "Please enter a valid email",
+  "REQUIRED_FIELD": "This field is required",
+  "INVALID_PHONE": "Please enter a valid phone number"
+}

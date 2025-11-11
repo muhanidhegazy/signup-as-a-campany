@@ -1,0 +1,84 @@
+/* الصق في signup.component.scss */
+.signup-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+  font-family: Arial, sans-serif;
+}
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+.signup-container button {
+  margin-right: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #666;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.signup-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.signup-container label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #333;
+}
+.signup-container input[type="text"],
+.signup-container input[type="email"],
+.signup-container input[type="url"],
+.signup-container input[type="tel"],
+.signup-container input[type="file"] {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-top: 0.3rem;
+}
+.signup-container small {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.2rem;
+}
+.logo-preview img {
+  margin-top: 0.8rem;
+  max-width: 150px;
+  max-height: 150px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.signup-container button[type="submit"] {
+  padding: 0.7rem 1rem;
+  font-weight: bold;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.signup-container button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+.signup-container .tip {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.signup-container .tip a {
+  color: #007bff;
+  text-decoration: none;
+}
+.signup-container .tip a:hover {
+  text-decoration: underline;
+}
